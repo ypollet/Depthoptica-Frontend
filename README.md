@@ -1,6 +1,10 @@
 # Stackoptica-Frontend
 Vue Frontend of Stackoptica
 
+# DEPRECATED
+
+Here is the link to the [`new version`](https://github.com/ypollet/Depthoptica) using shared librairies for Optica Viewers
+
 
 ## Requirements
 
