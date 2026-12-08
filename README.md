@@ -1,5 +1,5 @@
-# Stackoptica-Frontend
-Vue Frontend of Stackoptica
+# Depthoptica-Frontend
+Vue Frontend of Depthoptica
 
 # DEPRECATED
 
